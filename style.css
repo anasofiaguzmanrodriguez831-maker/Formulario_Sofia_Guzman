@@ -1,0 +1,128 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fcf4f7;
+    color: #4a4a4a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.contenedor-principal {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 680px;
+    padding: 35px 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(224, 180, 196, 0.25);
+    border: 1px solid #f3e1eb;
+}
+
+.contenedor-principal h2 {
+    color: #b85b84;
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 6px;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 14px;
+    color: #8c7b83;
+    margin-bottom: 25px;
+}
+
+#formulario {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    width: 100%;
+}
+
+.campo-item {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 calc(33.333% - 10px);
+    min-width: 150px;
+}
+
+.campo-item.full-width {
+    flex: 1 1 100%;
+    width: 100%;
+}
+
+.campo-item label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #7d5a68;
+    margin-bottom: 6px;
+}
+
+.campo-item input,
+.campo-item select {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #e2c0d0;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #4a4a4a;
+    background-color: #fffafc;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.campo-item input:focus,
+.campo-item select:focus {
+    border-color: #b85b84;
+    background-color: #ffffff;
+    box-shadow: 0 0 6px rgba(184, 91, 132, 0.2);
+}
+
+.campo-checkbox {
+    flex: 1 1 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.campo-checkbox input[type="checkbox"] {
+    accent-color: #b85b84;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.campo-checkbox label {
+    font-size: 13px;
+    color: #6e525d;
+    cursor: pointer;
+}
+
+.btn-enviar {
+    flex: 1 1 100%;
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #d883a7, #b85b84);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(184, 91, 132, 0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-enviar:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(184, 91, 132, 0.4);
+}
